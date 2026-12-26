@@ -56,6 +56,7 @@ build_jobs: &build_jobs
             - "3.3"
             - "3.4"
             - "4.0"
+            - "4.1"
 
 workflows:
   version: 2
